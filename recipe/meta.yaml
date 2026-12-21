@@ -1,5 +1,5 @@
 {% set name = "aria2p" %}
-{% set version = "0.12.3" %}
+{% set version = "0.13.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/aria2p-{{ version }}.tar.gz
-  sha256: c9d505ae6363092b5ea558160b408677adba876c89a50f9129e7505965e56d00
+  sha256: 43a423883925c0fb4da72ca8635b2665faad175204d59b0da5b463517a5a3f09
 
 build:
   entry_points:
